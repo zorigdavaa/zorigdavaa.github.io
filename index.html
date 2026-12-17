@@ -1,17 +1,146 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Zapwave Games — Indie Game Studio</title>
+    <meta name="description" content="Zapwave Games is an independent Unity game studio making casual and hyper-casual mobile games for Android and iOS.">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/style.css">
+    <meta property="og:title" content="Zapwave Games — Indie Game Studio">
+    <meta property="og:description" content="Casual and hyper-casual mobile games made with Unity.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zorigdavaa.github.io/">
 </head>
 
 <body>
-    <H1>
-        I Am a Unity Developer
-    </H1>
-    <a href="Privacy.html">Privacy</a>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="./"><img src="assets/logo.svg" alt=""><span>Zapwave Games</span></a>
+            <nav class="nav">
+                <a href="#games">Games</a>
+                <a href="#about">About</a>
+                <a href="support.html">Support</a>
+                <a href="Privacy.html">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <span class="eyebrow">Independent Game Studio</span>
+                <h1>Fun, simple games<br>made with <span>Unity</span>.</h1>
+                <p>We design and build casual and hyper-casual mobile games for Android and iOS — easy to pick up,
+                    hard to put down.</p>
+                <a class="btn primary" href="#games">See our games</a>
+                <a class="btn" href="mailto:zorigoo.nexus@gmail.com">Get in touch</a>
+            </div>
+        </div>
+
+        <section id="games">
+            <div class="container">
+                <h2 class="section-title">Games</h2>
+                <p class="section-sub">Published and upcoming titles.</p>
+
+                <!--
+                    HOW TO ADD A GAME:
+                    Copy one <article class="card"> block below and edit it.
+                    - Put a screenshot/icon in assets/games/ and set <img src="assets/games/your-game.png">
+                    - Replace the store links with your Google Play / App Store URLs
+                -->
+                <div class="grid">
+                    <article class="card">
+                        <div class="thumb">🎮</div>
+                        <div class="body">
+                            <h3>Your Game Title</h3>
+                            <p>A short one or two sentence description of the game and what makes it fun.</p>
+                            <div class="tags"><span class="tag">Hyper-casual</span><span class="tag">Android</span><span class="tag">iOS</span></div>
+                            <div class="store-links">
+                                <a href="#" target="_blank" rel="noopener">Google Play →</a>
+                                <a href="#" target="_blank" rel="noopener">App Store →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="thumb">🕹️</div>
+                        <div class="body">
+                            <h3>Another Game</h3>
+                            <p>A short one or two sentence description of the game and what makes it fun.</p>
+                            <div class="tags"><span class="tag">Casual</span><span class="tag">Android</span></div>
+                            <div class="store-links">
+                                <a href="#" target="_blank" rel="noopener">Google Play →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="thumb">🚀</div>
+                        <div class="body">
+                            <h3>Coming Soon</h3>
+                            <p>A new project is in development. Check back soon.</p>
+                            <div class="tags"><span class="tag">In development</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="alt">
+            <div class="container">
+                <h2 class="section-title">About</h2>
+                <p class="section-sub">Zapwave Games is an independent studio building mobile games with Unity.</p>
+                <div class="features">
+                    <div class="feature">
+                        <div class="icon">🧩</div>
+                        <h3>Unity &amp; C#</h3>
+                        <p>Gameplay programming, tools, UI and performance tuning for mobile devices.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="icon">📱</div>
+                        <h3>Mobile first</h3>
+                        <p>Games shipped for Android and iOS, designed for short, satisfying play sessions.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="icon">⚡</div>
+                        <h3>Fast prototyping</h3>
+                        <p>Quick iteration from idea to playable prototype to published game.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="icon">🔒</div>
+                        <h3>Player privacy</h3>
+                        <p>Clear policies and minimal data collection. Read the <a href="Privacy.html">privacy policy</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="contact-box">
+                    <h2>Let's talk</h2>
+                    <p>Questions about a game, a bug report, or a business inquiry? Send us an email.</p>
+                    <a class="btn primary" href="mailto:zorigoo.nexus@gmail.com">zorigoo.nexus@gmail.com</a>
+                    <a class="btn" href="https://github.com/zorigdavaa" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div>© <span id="year">2026</span> Zapwave Games. All rights reserved.</div>
+            <nav>
+                <a href="Privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="support.html">Support</a>
+                <a href="support.html#delete-data">Delete my data</a>
+            </nav>
+        </div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 
 </html>
